@@ -1,0 +1,30 @@
+name: Verify and package
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - run: npm ci && npm run build
+      - run: |
+          DB=/tmp/browser.sqlite uvicorn main:app --port 18764 &
+          curl --retry 10 --retry-connrefused -fsS localhost:18764/api/plans >/dev/null
+          CHROME=$(which google-chrome) npm test
+      - run: docker build -t university-os .
+      - if: startsWith(github.ref, 'refs/tags/v')
+        run: docker save university-os | gzip > university-os.tar.gz
+      - uses: actions/upload-artifact@v4
+        if: startsWith(github.ref, 'refs/tags/v')
+        with:
+          name: university-os
+          path: university-os.tar.gz

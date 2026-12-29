@@ -1,0 +1,7 @@
+*
+!*.tsx
+!*.py
+!style.css
+!index.html
+!package*.json
+!requirements.txt

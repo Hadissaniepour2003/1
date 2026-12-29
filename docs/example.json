@@ -1,0 +1,493 @@
+{
+  "name": "B.Sc. Computer Science",
+  "school": "Nordheim University",
+  "year": 2025,
+  "current": 3,
+  "electives": 24,
+  "cap": 30,
+  "modules": [
+    {
+      "code": "CS101",
+      "title": "Programming I",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [],
+      "deadline": null,
+      "slot": "1 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Passed",
+      "term": 1,
+      "source": "Nordheim • CS Handbook 2025 §1.1",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS102",
+      "title": "Linear Algebra",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [],
+      "deadline": null,
+      "slot": "2 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Passed",
+      "term": 1,
+      "source": "Nordheim • CS Handbook 2025 §1.2",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS103",
+      "title": "Digital Logic",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [],
+      "deadline": null,
+      "slot": "3 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Passed",
+      "term": 1,
+      "source": "Nordheim • CS Handbook 2025 §1.3",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS104",
+      "title": "Discrete Mathematics",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [],
+      "deadline": null,
+      "slot": "4 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Passed",
+      "term": 1,
+      "source": "Nordheim • CS Handbook 2025 §1.4",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS105",
+      "title": "Academic Writing",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [],
+      "deadline": null,
+      "slot": "5 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Passed",
+      "term": 1,
+      "source": "Nordheim • CS Handbook 2025 §1.5",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS201",
+      "title": "Programming II",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS101"
+      ],
+      "deadline": null,
+      "slot": "1 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Passed",
+      "term": 2,
+      "source": "Nordheim • CS Handbook 2025 §2.1",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS202",
+      "title": "Calculus",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS102"
+      ],
+      "deadline": null,
+      "slot": "2 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Passed",
+      "term": 2,
+      "source": "Nordheim • CS Handbook 2025 §2.2",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS203",
+      "title": "Computer Architecture",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS103"
+      ],
+      "deadline": null,
+      "slot": "3 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Passed",
+      "term": 2,
+      "source": "Nordheim • CS Handbook 2025 §2.3",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS204",
+      "title": "Probability",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS104"
+      ],
+      "deadline": null,
+      "slot": "4 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Passed",
+      "term": 2,
+      "source": "Nordheim • CS Handbook 2025 §2.4",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS205",
+      "title": "Web Development",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS105"
+      ],
+      "deadline": null,
+      "slot": "5 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Passed",
+      "term": 2,
+      "source": "Nordheim • CS Handbook 2025 §2.5",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS301",
+      "title": "Algorithms & Data Structures",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS201"
+      ],
+      "deadline": "2027-01-11",
+      "slot": "1 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Active",
+      "term": 3,
+      "source": "Nordheim • CS Handbook 2025 §3.1",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS302",
+      "title": "Database Systems",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS202"
+      ],
+      "deadline": "2027-01-12",
+      "slot": "2 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Active",
+      "term": 3,
+      "source": "Nordheim • CS Handbook 2025 §3.2",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS303",
+      "title": "Operating Systems",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS203"
+      ],
+      "deadline": "2027-01-13",
+      "slot": "3 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Active",
+      "term": 3,
+      "source": "Nordheim • CS Handbook 2025 §3.3",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS304",
+      "title": "Software Engineering",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS204"
+      ],
+      "deadline": "2027-01-14",
+      "slot": "4 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Active",
+      "term": 3,
+      "source": "Nordheim • CS Handbook 2025 §3.4",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS305",
+      "title": "Computer Networks",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS205"
+      ],
+      "deadline": "2027-01-15",
+      "slot": "5 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Active",
+      "term": 3,
+      "source": "Nordheim • CS Handbook 2025 §3.5",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS401",
+      "title": "Machine Learning",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS301"
+      ],
+      "deadline": null,
+      "slot": "1 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Planned",
+      "term": 4,
+      "source": "Nordheim • CS Handbook 2025 §4.1",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS402",
+      "title": "Distributed Systems",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS302"
+      ],
+      "deadline": null,
+      "slot": "2 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Planned",
+      "term": 4,
+      "source": "Nordheim • CS Handbook 2025 §4.2",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS403",
+      "title": "Human–Computer Interaction",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS303"
+      ],
+      "deadline": null,
+      "slot": "3 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Planned",
+      "term": 4,
+      "source": "Nordheim • CS Handbook 2025 §4.3",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS404",
+      "title": "Information Security",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS304"
+      ],
+      "deadline": null,
+      "slot": "4 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Planned",
+      "term": 4,
+      "source": "Nordheim • CS Handbook 2025 §4.4",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS405",
+      "title": "Research Methods",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS305"
+      ],
+      "deadline": null,
+      "slot": "5 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Planned",
+      "term": 4,
+      "source": "Nordheim • CS Handbook 2025 §4.5",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS501",
+      "title": "Cloud Computing",
+      "ects": 6,
+      "kind": "Elective",
+      "requires": [
+        "CS401"
+      ],
+      "deadline": null,
+      "slot": "1 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Planned",
+      "term": 5,
+      "source": "Nordheim • CS Handbook 2025 §5.1",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS502",
+      "title": "Data Visualization",
+      "ects": 6,
+      "kind": "Elective",
+      "requires": [
+        "CS402"
+      ],
+      "deadline": null,
+      "slot": "2 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Planned",
+      "term": 5,
+      "source": "Nordheim • CS Handbook 2025 §5.2",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS503",
+      "title": "Mobile Development",
+      "ects": 6,
+      "kind": "Elective",
+      "requires": [
+        "CS403"
+      ],
+      "deadline": null,
+      "slot": "3 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Planned",
+      "term": 5,
+      "source": "Nordheim • CS Handbook 2025 §5.3",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS504",
+      "title": "Compiler Design",
+      "ects": 6,
+      "kind": "Elective",
+      "requires": [
+        "CS404"
+      ],
+      "deadline": null,
+      "slot": "4 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Planned",
+      "term": 5,
+      "source": "Nordheim • CS Handbook 2025 §5.4",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS505",
+      "title": "Team Project",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS405"
+      ],
+      "deadline": null,
+      "slot": "5 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Planned",
+      "term": 5,
+      "source": "Nordheim • CS Handbook 2025 §5.5",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS601",
+      "title": "Ethics in Computing",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS501"
+      ],
+      "deadline": null,
+      "slot": "1 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Planned",
+      "term": 6,
+      "source": "Nordheim • CS Handbook 2025 §6.1",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS602",
+      "title": "Advanced Algorithms",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS502"
+      ],
+      "deadline": null,
+      "slot": "2 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Planned",
+      "term": 6,
+      "source": "Nordheim • CS Handbook 2025 §6.2",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS603",
+      "title": "Industry Seminar",
+      "ects": 6,
+      "kind": "Core",
+      "requires": [
+        "CS503"
+      ],
+      "deadline": null,
+      "slot": "3 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Planned",
+      "term": 6,
+      "source": "Nordheim • CS Handbook 2025 §6.3",
+      "confidence": 1.0
+    },
+    {
+      "code": "CS604",
+      "title": "Bachelor’s Thesis",
+      "ects": 12,
+      "kind": "Core",
+      "requires": [
+        "CS504"
+      ],
+      "deadline": null,
+      "slot": "4 10:00-11:30",
+      "attempts": 3,
+      "failures": 0,
+      "status": "Planned",
+      "term": 6,
+      "source": "Nordheim • CS Handbook 2025 §6.4",
+      "confidence": 1.0
+    }
+  ]
+}
